@@ -34,6 +34,7 @@ Servidor
 -Ens loguem a la aplicació
 
 
+![image](https://user-images.githubusercontent.com/101899220/167189178-83eac81a-7b9b-4459-8685-bf2564996081.png)
 
 ![image](https://user-images.githubusercontent.com/101899220/167186295-8db21cb8-506a-45db-abe2-3096fae1278a.png)
 
